@@ -1,0 +1,205 @@
+{
+ "GOOGLECALENDAR_EVENTS_LIST_ALL_CALENDARS": {
+  "events": [
+   {
+    "event": {
+     "id": "a1",
+     "iCalUID": "a1@x",
+     "status": "confirmed",
+     "summary": "Fernhill Outfitters <> Northbeam workshop",
+     "start": {
+      "dateTime": "2026-03-11T09:30:00-04:00"
+     },
+     "end": {
+      "dateTime": "2026-03-11T10:15:00-04:00"
+     },
+     "attendees": [
+      {
+       "email": "sam@northbeam.example",
+       "self": true,
+       "responseStatus": "accepted"
+      },
+      {
+       "email": "dana.okafor@fernhill.example",
+       "displayName": "Dana Okafor"
+      },
+      {
+       "email": "luis.brandt@fernhill.example",
+       "displayName": "Luis Brandt"
+      }
+     ],
+     "description": "Walk through replenishment for the outdoor category. Luis joins from finance. https://meet.google.com/abc-defg-hij",
+     "htmlLink": ""
+    }
+   },
+   {
+    "event": {
+     "id": "a2",
+     "iCalUID": "a2@x",
+     "status": "confirmed",
+     "summary": "Northbeam workshop",
+     "start": {
+      "dateTime": "2026-03-11T09:30:00-04:00"
+     },
+     "end": {
+      "dateTime": "2026-03-11T10:15:00-04:00"
+     },
+     "attendees": [
+      {
+       "email": "sam@northbeam.example",
+       "self": true,
+       "responseStatus": "accepted"
+      },
+      {
+       "email": "dana.okafor@fernhill.example",
+       "displayName": "Dana Okafor"
+      }
+     ],
+     "description": "Booked via scheduling link",
+     "htmlLink": ""
+    }
+   },
+   {
+    "event": {
+     "id": "a3",
+     "iCalUID": "a3@x",
+     "status": "confirmed",
+     "summary": "Focus time",
+     "start": {
+      "dateTime": "2026-03-10T14:00:00-04:00"
+     },
+     "end": {
+      "dateTime": "2026-03-10T16:00:00-04:00"
+     },
+     "attendees": [],
+     "description": "",
+     "htmlLink": ""
+    }
+   },
+   {
+    "event": {
+     "id": "a4",
+     "iCalUID": "a4@x",
+     "status": "confirmed",
+     "summary": "Pipeline review",
+     "start": {
+      "dateTime": "2026-03-10T16:00:00-04:00"
+     },
+     "end": {
+      "dateTime": "2026-03-10T16:30:00-04:00"
+     },
+     "attendees": [
+      {
+       "email": "sam@northbeam.example",
+       "self": true,
+       "responseStatus": "accepted"
+      },
+      {
+       "email": "priya@northbeam.example"
+      }
+     ],
+     "description": "",
+     "htmlLink": ""
+    }
+   },
+   {
+    "event": {
+     "id": "a5",
+     "iCalUID": "a5@x",
+     "status": "confirmed",
+     "summary": "Dentist",
+     "start": {
+      "dateTime": "2026-03-11T08:00:00-04:00"
+     },
+     "end": {
+      "dateTime": "2026-03-11T08:45:00-04:00"
+     },
+     "attendees": [],
+     "description": "https://zoom.us/j/1",
+     "htmlLink": ""
+    }
+   }
+  ],
+  "errors_by_calendar": {},
+  "bounded_outcome": {
+   "complete": true
+  }
+ },
+ "GMAIL_FETCH_EMAILS": {
+  "messages": [
+   {
+    "subject": "Re: Workshop next week",
+    "sender": "Dana Okafor <dana.okafor@fernhill.example>",
+    "to": "Sam Rivera <sam@northbeam.example>",
+    "messageTimestamp": "2026-03-06T15:10:00Z",
+    "messageText": "Sam, adding Luis Brandt, our finance director. He signs off on anything over $50K and will ask how fast this pays back. We had $400K of winter stock left over in January, so he is listening. Our current planning contract renews May 31."
+   },
+   {
+    "subject": "Pricing question",
+    "sender": "Dana Okafor <dana.okafor@fernhill.example>",
+    "to": "Sam Rivera <sam@northbeam.example>",
+    "messageTimestamp": "2026-02-20T18:02:00Z",
+    "messageText": "The $68K quote is above what I had in mind. I need to see what it does for the outdoor category before I take it further. IT also wants to know how you connect to our ERP."
+   },
+   {
+    "subject": "Re: Pricing question",
+    "sender": "Sam Rivera <sam@northbeam.example>",
+    "to": "Dana Okafor <dana.okafor@fernhill.example>",
+    "messageTimestamp": "2026-02-20T19:30:00Z",
+    "messageText": "Understood. I will bring a replenishment example for outdoor and send the ERP connection guide by Feb 27."
+   }
+  ]
+ },
+ "EXA_SEARCH": [
+  {
+   "match": "overview",
+   "data": {
+    "results": [
+     {
+      "title": "About Fernhill Outfitters",
+      "url": "https://fernhill.example/about",
+      "highlights": [
+       "Fernhill Outfitters runs 42 stores and an online shop selling outdoor clothing and gear across Canada."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "match": "news",
+   "data": {
+    "results": [
+     {
+      "title": "Fernhill to open six stores in 2026",
+      "url": "https://news.example/fernhill-six-stores",
+      "publishedDate": "2026-02-24",
+      "highlights": [
+       "Fernhill Outfitters will open six stores in Alberta and British Columbia this year. The chain said it wants to carry less end-of-season stock."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "match": "luis brandt",
+   "data": {
+    "results": [
+     {
+      "title": "Luis Brandt, Finance Director, Fernhill Outfitters",
+      "url": "https://people.example/luis-brandt",
+      "highlights": [
+       "Finance Director at Fernhill Outfitters since 2025. Previously ran store finance at a grocery chain."
+      ]
+     },
+     {
+      "title": "Luis Brandt, jazz pianist",
+      "url": "https://music.example/luis-brandt",
+      "highlights": [
+       "Luis Brandt plays piano in Lisbon."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

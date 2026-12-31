@@ -1,0 +1,27 @@
+[me]
+name = "Sam Rivera"
+emails = ["sam@northbeam.example"]
+role = "Account Executive at Northbeam, which sells inventory planning software to mid-size retailers"
+# What a good call looks like for you. The agent uses this to set the goal and agenda.
+playbook = "Leave every call with a dated next step and one new stakeholder."
+
+[calls]
+hours_before = 24
+timezone = "America/Toronto"
+# Guests on these domains don't count as external.
+internal_domains = ["northbeam.example"]
+# Checked before anything else. A matching event is never searched, never sent to a
+# model and never written up. Put lawyers, doctors and anything private here.
+# Words match the event title only; domains match guests, title, location and body.
+never_prep_domains = []
+never_prep_words = ["doctor", "dentist", "lawyer", "therapy", "therapist"]
+
+[apps]
+# Only needed if you have connected more than one account for an app.
+gmail_account = ""
+drive_folder = "Call Prep"
+use_gmail = true
+use_web = true
+
+[model]
+name = "claude-sonnet-5-6"
